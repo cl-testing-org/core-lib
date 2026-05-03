@@ -1,0 +1,5 @@
+// Package lib provides shared math utilities.
+package lib
+
+// Add returns the sum of a and b.
+func Add(a, b int) int { return a + b }
